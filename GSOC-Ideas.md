@@ -1,1 +1,0 @@
-Welcome to the Pillow wiki for GSOC Ideas!
