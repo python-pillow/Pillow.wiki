@@ -1,6 +1,6 @@
 Welcome to the Pillow wiki for GSOC Ideas!
 
-# Improved documentation, possibly in the form of a book
+## Improved documentation, possibly in the form of a book
 
 _From Prashant Shrivastava, a potential GSOC participant who reached out to Alex Clark about Pillow participating in GSOC:_
 
